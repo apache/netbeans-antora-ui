@@ -11,7 +11,7 @@
         "gulp": "gulp"
     },
     "devDependencies": {
-        "@asciidoctor/core": "~4.3",
+        "@asciidoctor/core": "~4.4",
         "@highlightjs/cdn-assets": "~11.12.0",
         "@vscode/gulp-vinyl-zip": "~2.7",
         "eslint-config-standard": "~17.1",
