@@ -12,14 +12,14 @@
     },
     "devDependencies": {
         "@asciidoctor/core": "~4.4",
-        "@highlightjs/cdn-assets": "~11.12.0",
+        "@highlightjs/cdn-assets": "~11.13.0",
         "@vscode/gulp-vinyl-zip": "~2.7",
         "eslint-config-standard": "~17.1",
         "fancy-log": "~2.0",
         "foundation-sites": "6.9.0",
         "fs-extra": "~11.4",
         "gulp": "~5.0",
-        "gulp-eslint-new": "~2.6.2",
+        "gulp-eslint-new": "~3.0.0",
         "gulp-rename": "~2.1.0",
         "gulp-sass": "~6.0",
         "handlebars": "~4.7",
@@ -28,7 +28,7 @@
         "js-yaml": "~5.6",
         "merge-stream": "~2.0",
         "motion-ui": "2.0.8",
-        "sass": "^1.109.0",
+        "sass": "^2.2.0",
         "vinyl-fs": "~4.0",
         "what-input": "~5.2.12"
     }
